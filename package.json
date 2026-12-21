@@ -47,7 +47,7 @@
     "vue": "^3.5.0"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.0.0",
+    "@sxzz/eslint-config": "^9.0.0",
     "@sxzz/prettier-config": "^2.3.1",
     "@types/node": "^25.6.0",
     "@typescript/native-preview": "7.0.0-dev.20260503.1",
